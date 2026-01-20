@@ -1,4 +1,4 @@
 # unitedcollege-demo
 This is my first Repository.
 <br>
-Author- Vikas singh
+Author- Vikas (united college)
